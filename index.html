@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#ffeabc">
+<title>老板还有 3 秒转身</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<aside class="side left"><b>老板还有<br><em>3 秒</em>转身</b><div>带薪摸鱼，才是打工人的体面</div></aside>
+<aside class="side right"><b>摸鱼小抄</b><p>按住鼠标　疯狂摸鱼</p><p>松开鼠标　假装工作</p><strong>红灯亮后松手　+300</strong></aside>
+<main id="frame">
+<div id="stage">
+<canvas id="scene" aria-label="暖阳下的办公室工位"></canvas>
+<section id="home">
+<h1>老板还有 3 秒转身</h1>
+<button id="start" class="big orange"><i class="play"></i>开始上班 <small>09:00 → 18:00</small></button>
+<button id="endless" class="big mint"><span class="infinite">∞</span> 无尽加班</button>
+<button id="records" class="paper"><span class="heading"><i class="crown"></i>摸鱼榜 <span id="awards"></span></span><span id="bests"></span></button>
+</section>
+<section id="hud" hidden>
+<div class="time"><b id="clock"></b><span id="shift"></span></div>
+<div class="energy"><div id="bar"><i></i></div><span id="percent"></span></div>
+<div class="points"><span>得分 <b id="score"></b></span><span id="salary"></span><span id="combo"></span><span id="high"></span></div>
+<div id="alarm"><i id="ring"></i><span id="alarmText"></span></div>
+<div id="guide"></div>
+</section>
+<nav id="nav">
+<button id="restart" aria-label="重新开始" hidden><svg viewBox="0 0 24 24"><path d="M4 10a8.3 8.3 0 1 1 1 7 M4 4v6h6"/></svg></button>
+<button id="mute" aria-label="静音"><svg viewBox="0 0 24 24"><path class="speaker" d="M2 9H6L12 4V20L6 15H2Z"/><path class="audible" d="M16 8Q20 12 16 16M19 4Q26 12 19 20"/><path class="silent" d="M16 9L22 15M22 9L16 15"/></svg></button>
+<button id="help" aria-label="玩法教程"><span>?</span><small>玩法教程</small></button>
+</nav>
+<div id="toast" hidden></div>
+<section id="result" hidden>
+<header id="seal"><strong id="stamp"></strong><span id="substamp"></span></header>
+<div id="report" class="paper"><h2 id="line"></h2><div id="summary"></div><div id="stats"></div><div id="collection"></div></div>
+<button id="again" class="big orange">再来一局</button>
+<button id="share" class="big mint">生成社死战绩图</button><button id="back">回首页</button>
+</section>
+<section id="dialog" class="overlay" hidden>
+<div class="paper modal"><h2 id="panelTitle"></h2><div id="panel"></div><button id="dismiss" class="big orange">知道了，开摸！</button></div>
+</section>
+<section id="preview" class="overlay" hidden><canvas id="poster" width="1080" height="1920" aria-label="战绩图"></canvas><a id="save" class="big orange" download="boss-3s-score.png">保存图片</a><button id="close">返回战绩</button></section>
+</div></main>
+<script src="core.js"></script><script src="audio.js"></script><script src="art.js"></script><script src="app.js"></script>
+</body></html>
